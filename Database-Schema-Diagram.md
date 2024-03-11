@@ -1,6 +1,3 @@
-<img width="706" alt="Screenshot 2024-03-11 at 1 00 59 PM" src="https://github.com/The-Final-East-Code/PredictoCrypto/assets/146587839/feb25a27-9a13-40ad-979e-e5456ab5ccdf">
-
-Creating a detailed database schema diagram involves understanding the specific requirements of your application and its data models. Since I don't have the specific details of your project, I'll provide a generic example using the concept of a cryptocurrency tracking application. In this example, I'll consider three main data models: Users, Cryptocurrencies, and Alerts.
 
 ### Database Schema Diagram:
 
