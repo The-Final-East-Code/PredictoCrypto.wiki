@@ -20,17 +20,21 @@ In this case, you might not need a complex database model. You can focus on mode
 ```python
 # predictocrypto/models.py
 
+
 from django.db import models
 
 class Cryptocurrency(models.Model):
     name = models.CharField(max_length=255)
     symbol = models.CharField(max_length=10, unique=True)
     description = models.TextField()
+    current_price = models.DecimalField(max_digits=15, decimal_places=2)
+    market_cap = models.DecimalField(max_digits=15, decimal_places=2)
     # Add more fields as needed
 
     def __str__(self):
         return self.name
-```
+   return self.name
+
 
 ### 4. Update `predictocrypto/settings.py`:
 
