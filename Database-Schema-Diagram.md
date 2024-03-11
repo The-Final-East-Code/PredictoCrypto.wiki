@@ -10,7 +10,8 @@
 | - email         |        | - symbol              |        | - cryptoId   |
 | - passwordHash  |        | - currentPrice        |        | - threshold  |
 |                 |        | - marketCap           |        +-------------+
-|                 |        | - volume24h           |
+|                 |        |
+          |
 +-----------------+        |                       |
                            +-----------------------+
 ```
