@@ -11,7 +11,7 @@
 -PredictoCrypto - 
 
 ## Project Management Tool
-- Trello 
+- [Trello](https://trello.com/invite/b/IwybMxfM/ATTI8cdc49bbd6faaae0023aa4519bf760c1C03227CF/kanban-template)
 
 ## WhiteBoard Tool
 - Figma
@@ -200,12 +200,7 @@ Describe at least:
 **Identifying, Assigning, and Completing Tasks:**
 - Utilize a project management tool.
 - Explicitly call out work hours and task distribution.
-  
-**Project Management Tool:**
-- [Link to Project Management Tool]
-
-## Presentation Deck
-- [Link to Presentation Deck](https://docs.google.com/presentation/d/1qtk-lBF2fSDQ6VZPyW7gcigbV21u-4x-UEj0RwBaDp0/edit?usp=sharing)
+ 
 
 **Schedule for Practice Session:**
 - Work with the instructor to schedule a practice run during the class session before the actual presentation.
