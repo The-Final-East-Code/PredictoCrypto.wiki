@@ -25,7 +25,9 @@ The MVP for PredictoCrypto would include the following key features:
 5. **Demo Predictive Model:**
    - Implementation of a basic predictive model for demonstration purposes, showcasing the potential of the platform.
 
-6. **User Feedback Mechanism:**
-   - A basic feedback mechanism to collect user input and improve the platform based on user needs and preferences.
-
 By presenting these features in the MVP, the team can demonstrate the core functionality of PredictoCrypto and gather valuable feedback from users. This allows for iterative development and refinement based on user insights and market demands.
+
+Features:
+Top 20 cryptocurrencies listed. (home)
+Click on any of the currencies, it will take you to the learn page. (learn - currency details)
+Predicts crypto performance based on historical data. (prediction)
