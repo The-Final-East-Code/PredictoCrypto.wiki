@@ -11,10 +11,10 @@
 -PredictoCrypto - 
 
 ## Project Management Tool
-- Invision
+- Trello 
 
 ## WhiteBoard Tool
-- [Figma]
+- Figma
 
 ## GitFlow
 
