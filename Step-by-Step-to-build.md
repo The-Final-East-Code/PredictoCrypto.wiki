@@ -124,6 +124,41 @@ urlpatterns = [
 
 For Kaggle integration, you'll need to use Kaggle's API and datasets. You might want to explore Kaggle's API documentation and integrate it into your prediction view. Ensure you handle API keys and data retrieval securely.
 
+### 9a. 
+
+import requests
+
+def get_top_cryptos(limit=20):
+    url = f'https://api.coingecko.com/api/v3/coins/markets'
+    params = {
+        'vs_currency': 'usd',
+        'order': 'market_cap_desc',
+        'per_page': limit,
+        'page': 1,
+        'sparkline': False,
+    }
+
+    response = requests.get(url, params=params)
+    data = response.json()
+
+    if response.status_code == 200:
+        return data
+    else:
+        print(f"Error: {response.status_code}")
+        return None
+
+def main():
+    top_cryptos = get_top_cryptos()
+
+    if top_cryptos:
+        print("Top 20 Cryptocurrencies by Market Cap:")
+        for index, crypto in enumerate(top_cryptos, start=1):
+            print(f"{index}. {crypto['name']} ({crypto['symbol']}): ${crypto['market_cap']:,}")
+
+if __name__ == "__main__":
+    main()
+
+
 ### 10. Run Development Server:
 
 ```bash
